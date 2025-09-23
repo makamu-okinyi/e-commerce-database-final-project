@@ -1,17 +1,12 @@
-
--- ecommerce_full.sql
+-- ecommerce database.sql
 -- Combined schema, sample data, stored procedures, and triggers for the E-commerce Store
--- Run this file in MySQL (InnoDB). Adjust user privileges and SQL_MODE as needed.
-
--- Drop DB if exists (uncomment to reset)
--- DROP DATABASE IF EXISTS ecommerce_store;
 CREATE DATABASE IF NOT EXISTS ecommerce_store
 CHARACTER SET = 'utf8mb4'
 COLLATE = 'utf8mb4_unicode_ci';
 USE ecommerce_store;
 
--- ========== SCHEMA (same as provided earlier) ==========
--- (For brevity in this file we re-create the full schema)
+-- ========== SCHEMA ==========
+-- creating full schema
 -- Users and profiles
 CREATE TABLE IF NOT EXISTS users (
     user_id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
